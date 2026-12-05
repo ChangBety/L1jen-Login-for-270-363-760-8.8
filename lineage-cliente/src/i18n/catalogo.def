@@ -1,0 +1,433 @@
+// Catálogo de textos de la interfaz del cliente. Cada línea: X(clave, es, en, pt, de, fr, zh).
+// Orden de los idiomas: es, en, pt, de, fr, zh (ver textos.h). Los %d / %s se conservan en todas.
+// Se agrega una línea por texto nuevo; no hace falta tocar nada más (tests/test_textos.cpp
+// verifica que cada clave tenga los seis idiomas).
+
+// --- Comunes -------------------------------------------------------------------------------
+X(UI_F2_ORIGINAL, "F2: interfaz original", "F2: original interface", "F2: interface original",
+  "F2: Originaloberfläche", "F2 : interface d'origine",
+  "F2：原始界面")
+X(UI_VOLVER, "Volver", "Back", "Voltar", "Zurück", "Retour",
+  "返回")
+X(UI_AJUSTES, "Ajustes", "Settings", "Ajustes", "Einstellungen", "Paramètres",
+  "设置")
+
+// --- Login ---------------------------------------------------------------------------------
+X(LOGIN_SERVIDOR, "Servidor", "Server", "Servidor", "Server", "Serveur",
+  "服务器")
+X(LOGIN_CUENTA, "Cuenta", "Account", "Conta", "Konto", "Compte",
+  "账号")
+X(LOGIN_CLAVE, "Clave", "Password", "Senha", "Passwort", "Mot de passe",
+  "密码")
+X(LOGIN_ENTRAR, "Entrar", "Login", "Entrar", "Anmelden", "Connexion",
+  "登录")
+X(LOGIN_SALIR, "Salir", "Quit", "Sair", "Beenden", "Quitter",
+  "退出")
+X(LOGIN_CONECTANDO, "Conectando...", "Connecting...", "Conectando...", "Verbinde...", "Connexion...",
+  "正在连接...")
+X(LOGIN_ERR_CUENTA_EXISTE, "La cuenta ya existe.", "The account already exists.", "A conta já existe.",
+  "Das Konto existiert bereits.", "Le compte existe déjà.",
+  "账号已存在。")
+X(LOGIN_ERR_CLAVE, "Usuario o clave incorrectos.", "Wrong account or password.", "Conta ou senha incorretas.",
+  "Konto oder Passwort falsch.", "Compte ou mot de passe incorrect.",
+  "账号或密码错误。")
+X(LOGIN_ERR_EN_USO, "La cuenta ya está en uso.", "The account is already in use.", "A conta já está em uso.",
+  "Das Konto wird bereits verwendet.", "Le compte est déjà utilisé.",
+  "该账号正在使用中。")
+X(LOGIN_ERR_RECHAZO, "El servidor rechazó el ingreso.", "The server rejected the login.",
+  "O servidor recusou o acesso.", "Der Server hat die Anmeldung abgelehnt.", "Le serveur a refusé la connexion.",
+  "服务器拒绝了登录。")
+X(LOGIN_ERR_LANZADOR, "El lanzador del servidor no dio un puerto (o tardó más de 30 s).",
+  "The server launcher gave no port (or took over 30 s).", "O lançador do servidor não deu uma porta (ou levou mais de 30 s).",
+  "Der Server-Launcher hat keinen Port geliefert (oder brauchte über 30 s).",
+  "Le lanceur du serveur n'a donné aucun port (ou a pris plus de 30 s).",
+  "服务器启动器没有给出端口（或超过 30 秒）。")
+X(LOGIN_ERR_PROTOCOLO, "Versión de protocolo desconocida: ", "Unknown protocol version: ",
+  "Versão de protocolo desconhecida: ", "Unbekannte Protokollversion: ", "Version de protocole inconnue : ",
+  "未知的协议版本：")
+
+// --- Crear personaje -----------------------------------------------------------------------
+X(CREAR_TITULO, "Nuevo personaje", "New character", "Novo personagem", "Neuer Charakter", "Nouveau personnage",
+  "新建角色")
+X(CREAR_CLASE, "Clase", "Class", "Classe", "Klasse", "Classe",
+  "职业")
+X(CREAR_SEXO, "Sexo", "Sex", "Sexo", "Geschlecht", "Sexe",
+  "性别")
+X(CREAR_HOMBRE, "Hombre", "Male", "Masculino", "Männlich", "Homme",
+  "男")
+X(CREAR_MUJER, "Mujer", "Female", "Feminino", "Weiblich", "Femme",
+  "女")
+X(CREAR_ATRIBUTOS, "Atributos", "Attributes", "Atributos", "Attribute", "Attributs",
+  "属性")
+X(CREAR_PUNTOS_LIBRES, "Puntos libres: %d", "Points left: %d", "Pontos livres: %d", "Freie Punkte: %d",
+  "Points restants : %d",
+  "剩余点数：%d")
+X(CREAR_NOMBRE, "Nombre", "Name", "Nome", "Name", "Nom",
+  "名字")
+X(CREAR_CREAR, "Crear", "Create", "Criar", "Erstellen", "Créer",
+  "创建")
+X(CREAR_FALTA_PUNTOS, "Hay que repartir todos los puntos.", "Spend all the points.",
+  "Distribua todos os pontos.", "Alle Punkte verteilen.", "Répartissez tous les points.",
+  "需要把点数分配完。")
+X(CREAR_FALTA_NOMBRE, "Falta el nombre.", "The name is missing.", "Falta o nome.", "Der Name fehlt.",
+  "Il manque le nom.",
+  "缺少名字。")
+X(CREAR_ERR_NOMBRE_EXISTE, "Ese nombre ya existe.", "That name already exists.", "Esse nome já existe.",
+  "Dieser Name existiert bereits.", "Ce nom existe déjà.",
+  "该名字已存在。")
+X(CREAR_ERR_NOMBRE_INVALIDO, "Nombre inválido.", "Invalid name.", "Nome inválido.", "Ungültiger Name.",
+  "Nom invalide.",
+  "名字无效。")
+X(CREAR_ERR_REPARTO, "Reparto de puntos inválido o sin ranuras libres.",
+  "Invalid point allocation or no free slots.", "Distribuição de pontos inválida ou sem vagas livres.",
+  "Ungültige Punkteverteilung oder keine freien Plätze.",
+  "Répartition des points invalide ou aucun emplacement libre.",
+  "点数分配无效或没有空余槽位。")
+X(CREAR_ERR_GENERICO, "No se pudo crear el personaje.", "The character could not be created.",
+  "Não foi possível criar o personagem.", "Der Charakter konnte nicht erstellt werden.",
+  "Impossible de créer le personnage.",
+  "无法创建角色。")
+
+// --- Selección de personaje ----------------------------------------------------------------
+X(PJ_TITULO, "Elige un personaje", "Select a character", "Escolha um personagem", "Charakter wählen",
+  "Choisir un personnage",
+  "选择角色")
+X(PJ_NUEVO, "+ Nuevo personaje", "+ New character", "+ Novo personagem", "+ Neuer Charakter",
+  "+ Nouveau personnage",
+  "+ 新建角色")
+X(PJ_LINEA, "Nv %d %s%s%s", "Lv %d %s%s%s", "Nv %d %s%s%s", "Stufe %d %s%s%s", "Niv %d %s%s%s",
+  "等级 %d %s%s%s")
+X(PJ_ELEGIR, "Elige un personaje de la lista", "Choose a character from the list",
+  "Escolha um personagem da lista", "Wähle einen Charakter aus der Liste",
+  "Choisissez un personnage dans la liste",
+  "请从列表中选择一个角色")
+X(PJ_ENTRAR, "Entrar", "Enter", "Entrar", "Betreten", "Entrer",
+  "进入")
+X(PJ_BORRAR, "Borrar", "Delete", "Apagar", "Löschen", "Supprimer",
+  "删除")
+X(PJ_SEGURO, "¿Seguro?", "Sure?", "Tem certeza?", "Sicher?", "Sûr ?",
+  "确定？")
+X(PJ_NIVEL, "Nivel", "Level", "Nível", "Stufe", "Niveau",
+  "等级")
+X(PJ_LEGAL, "Legal", "Lawful", "Ordeiro", "Rechtschaffen", "Loyal",
+  "守序")
+
+// --- Clases (nombres del juego) ------------------------------------------------------------
+X(CLASE_PRINCIPE, "Príncipe", "Prince", "Príncipe", "Prinz", "Prince",
+  "王族")
+X(CLASE_CABALLERO, "Caballero", "Knight", "Cavaleiro", "Ritter", "Chevalier",
+  "骑士")
+X(CLASE_ELFO, "Elfo", "Elf", "Elfo", "Elf", "Elfe",
+  "妖精")
+X(CLASE_MAGO, "Mago", "Wizard", "Mago", "Magier", "Magicien",
+  "法师")
+X(CLASE_ELFO_OSCURO, "Elfo oscuro", "Dark Elf", "Elfo sombrio", "Dunkelelf", "Elfe noir",
+  "黑暗妖精")
+X(CLASE_CABALLERO_DRAGON, "Caballero dragón", "Dragon Knight", "Cavaleiro dragão", "Drachenritter",
+  "Chevalier dragon",
+  "龙骑士")
+X(CLASE_ILUSIONISTA, "Ilusionista", "Illusionist", "Ilusionista", "Illusionist", "Illusionniste",
+  "幻术师")
+
+// --- Ventana de ajustes (app/ajustes_ui.cpp) ------------------------------------------------
+X(AJ_TITULO, "AJUSTES DEL CLIENTE", "CLIENT SETTINGS", "AJUSTES DO CLIENTE", "CLIENT-EINSTELLUNGEN",
+  "PARAMÈTRES DU CLIENT",
+  "客户端设置")
+X(AJ_PESTANA_JUEGO, "Juego", "Game", "Jogo", "Spiel", "Jeu",
+  "游戏")
+X(AJ_PESTANA_INTERFAZ, "Interfaz", "Interface", "Interface", "Oberfläche", "Interface",
+  "界面")
+X(AJ_PESTANA_AUDIO, "Audio", "Audio", "Áudio", "Audio", "Audio",
+  "音频")
+X(AJ_PESTANA_SERVIDORES, "Servidores", "Servers", "Servidores", "Server", "Serveurs",
+  "服务器")
+X(AJ_PESTANA_PERSONAJES, "Personajes", "Characters", "Personagens", "Charaktere", "Personnages",
+  "角色")
+X(AJ_PESTANA_AYUDA, "Ayuda", "Help", "Ajuda", "Hilfe", "Aide",
+  "帮助")
+X(AJ_SI, "Sí", "Yes", "Sim", "Ja", "Oui",
+  "是")
+X(AJ_NO, "No", "No", "Não", "Nein", "Non",
+  "否")
+X(AJ_NUEVO_NOMBRE, "Nuevo", "New", "Novo", "Neu", "Nouveau",
+  "新建")
+X(AJ_ERR_ANCHO, "Ventana: el ancho debe estar entre 320 y 7680", "Window: width must be between 320 and 7680",
+  "Janela: a largura deve estar entre 320 e 7680", "Fenster: Breite muss zwischen 320 und 7680 liegen",
+  "Fenêtre : la largeur doit être entre 320 et 7680",
+  "窗口：宽度必须在 320 到 7680 之间")
+X(AJ_ERR_ALTO, "Ventana: el alto debe estar entre 240 y 4320", "Window: height must be between 240 and 4320",
+  "Janela: a altura deve estar entre 240 e 4320", "Fenster: Höhe muss zwischen 240 und 4320 liegen",
+  "Fenêtre : la hauteur doit être entre 240 et 4320",
+  "窗口：高度必须在 240 到 4320 之间")
+X(AJ_ERR_ZOOM, "Zoom: entre 0 (automático) y 16", "Zoom: between 0 (automatic) and 16",
+  "Zoom: entre 0 (automático) e 16", "Zoom: zwischen 0 (automatisch) und 16", "Zoom : entre 0 (automatique) et 16",
+  "缩放：0（自动）到 16 之间")
+X(AJ_ERR_OPACIDAD, "Opacidad de ventanas: entre 0 y 255", "Window opacity: between 0 and 255",
+  "Opacidade das janelas: entre 0 e 255", "Fensterdeckkraft: zwischen 0 und 255",
+  "Opacité des fenêtres : entre 0 et 255",
+  "窗口不透明度：0 到 255 之间")
+X(AJ_ERR_MUSICA, "Volumen de música: entre 0 y 100", "Music volume: between 0 and 100",
+  "Volume da música: entre 0 e 100", "Musiklautstärke: zwischen 0 und 100", "Volume de la musique : entre 0 et 100",
+  "音乐音量：0 到 100 之间")
+X(AJ_ERR_EFECTOS, "Volumen de efectos: entre 0 y 100", "Sound effects volume: between 0 and 100",
+  "Volume dos efeitos: entre 0 e 100", "Effektlautstärke: zwischen 0 und 100", "Volume des effets : entre 0 et 100",
+  "音效音量：0 到 100 之间")
+X(AJ_ERR_PUERTO, "Servidor: el puerto debe estar entre 1 y 65535", "Server: port must be between 1 and 65535",
+  "Servidor: a porta deve estar entre 1 e 65535", "Server: Port muss zwischen 1 und 65535 liegen",
+  "Serveur : le port doit être entre 1 et 65535",
+  "服务器：端口必须在 1 到 65535 之间")
+X(AJ_CARPETA, "Carpeta del juego", "Game folder", "Pasta do jogo", "Spielordner", "Dossier du jeu",
+  "游戏目录")
+X(AJ_BUSCAR, "Buscar carpeta...", "Browse folder...", "Procurar pasta...", "Ordner suchen...", "Parcourir...",
+  "浏览目录...")
+X(AJ_CARPETA_OK, "Carpeta correcta: están los .pak del juego.", "Folder OK: the game .pak files are here.",
+  "Pasta correta: os arquivos .pak do jogo estão aqui.", "Ordner korrekt: die .pak-Dateien sind vorhanden.",
+  "Dossier correct : les fichiers .pak du jeu sont là.",
+  "目录正确：游戏的 .pak 文件都在。")
+X(AJ_CARPETA_MAL, "Aquí no están Sprite.pak, Text.pak y Tile.pak.",
+  "Sprite.pak, Text.pak and Tile.pak are not here.", "Sprite.pak, Text.pak e Tile.pak não estão aqui.",
+  "Sprite.pak, Text.pak und Tile.pak fehlen hier.", "Sprite.pak, Text.pak et Tile.pak ne sont pas ici.",
+  "这里没有 Sprite.pak、Text.pak 和 Tile.pak。")
+X(AJ_CARPETA_CAMBIADA, "Carpeta del juego cambiada.", "Game folder changed.", "Pasta do jogo alterada.",
+  "Spielordner geändert.", "Dossier du jeu modifié.",
+  "游戏目录已更改。")
+X(AJ_CARPETA_NO, "Esa carpeta no tiene los .pak del juego.", "That folder doesn't have the game .pak files.",
+  "Essa pasta não tem os arquivos .pak do jogo.", "Dieser Ordner enthält nicht die .pak-Dateien des Spiels.",
+  "Ce dossier ne contient pas les fichiers .pak du jeu.",
+  "该目录里没有游戏的 .pak 文件。")
+X(AJ_CAMARA, "Cámara a saltos (F4)", "Jump camera (F4)", "Câmera por saltos (F4)", "Sprungkamera (F4)",
+  "Caméra par sauts (F4)",
+  "跳跃镜头（F4）")
+X(AJ_CHAT_ENTER, "Enter abre el chat", "Enter opens chat", "Enter abre o chat", "Enter öffnet den Chat",
+  "Entrée ouvre le chat",
+  "Enter 打开聊天")
+X(AJ_SOMBRA, "Sombra en personajes", "Shadow on characters", "Sombra nos personagens", "Schatten auf Charakteren",
+  "Ombre sur les personnages",
+  "角色阴影")
+X(AJ_EFECTO_LUZ, "Noche y mazmorras oscuras", "Night and dark dungeons", "Noite e masmorras escuras",
+  "Nacht und dunkle Verliese", "Nuit et donjons sombres",
+  "夜晚与黑暗地牢")
+X(AJ_EFECTO_AGUA, "Tinte azul bajo el agua", "Blue tint underwater", "Tom azul debaixo d'água",
+  "Blauer Farbton unter Wasser", "Teinte bleue sous l'eau",
+  "水下蓝色滤镜")
+X(AJ_EFECTO_OLA, "Ola bajo el agua", "Wave underwater", "Onda debaixo d'água", "Welle unter Wasser",
+  "Vague sous l'eau",
+  "水下波纹")
+X(AJ_EFECTO_INFRA, "Visión de elfo", "Elf vision", "Visão de elfo", "Elfensicht", "Vision de l'elfe",
+  "妖精视界")
+X(AJ_COMPENSAR, "Compensar ataque", "Attack compensation", "Compensar ataque", "Angriffskompensation",
+  "Compensation d'attaque",
+  "攻击补偿")
+X(AJ_TEXTO_DANO, "Texto de daño", "Damage text", "Texto de dano", "Schadenstext", "Texte de dégâts",
+  "伤害数字")
+X(AJ_BARRA_PJ, "Barra HP/MP sobre el personaje", "HP/MP bar over the character", "Barra HP/MP sobre o personagem",
+  "HP/MP-Leiste am Charakter", "Barre PV/PM sur le personnage",
+  "角色头顶 HP/MP 条")
+X(AJ_NOMBRES_ITEMS, "Nombre de los objetos en el suelo", "Ground item names", "Nomes dos objetos no chão",
+  "Namen der Bodenobjekte", "Noms des objets au sol",
+  "地面物品名字")
+X(AJ_NOMBRES_MONSTRUOS, "Nombre de los monstruos", "Monster names", "Nomes dos monstros",
+  "Namen der Monster", "Noms des monstres",
+  "怪物名字")
+X(AJ_PAGINAS_BARRA, "Páginas de la barra de atajos (1-9)", "Hotbar pages (1-9)", "Páginas da barra de atalhos (1-9)",
+  "Seiten der Schnellleiste (1-9)", "Pages de la barre de raccourcis (1-9)",
+  "快捷栏页数（1-9）")
+X(AJ_ERR_PAGINAS, "Páginas de la barra: entre 1 y 9", "Hotbar pages: between 1 and 9", "Páginas da barra: entre 1 e 9",
+  "Seiten der Leiste: zwischen 1 und 9", "Pages de la barre : entre 1 et 9",
+  "快捷栏页数：1 到 9 之间")
+X(AJ_MS_MANTENER, "Mantener 1-0 para lanzar sobre uno mismo (ms)", "Hold 1-0 to self-cast (ms)",
+  "Manter 1-0 para lançar em si mesmo (ms)", "1-0 halten: auf sich selbst wirken (ms)", "Maintenir 1-0 pour se cibler (ms)",
+  "长按 1-0 对自己释放（毫秒）")
+X(AJ_ERR_MS_MANTENER, "Mantener 1-0: entre 150 y 1000 ms", "Hold 1-0: between 150 and 1000 ms",
+  "Manter 1-0: entre 150 e 1000 ms", "1-0 halten: zwischen 150 und 1000 ms", "Maintenir 1-0 : entre 150 et 1000 ms",
+  "长按 1-0：150 到 1000 毫秒之间")
+X(AJ_FPS, "Mostrar FPS (Mayús+F3)", "Show FPS (Shift+F3)", "Mostrar FPS (Shift+F3)", "FPS anzeigen (Umschalt+F3)", "Afficher les FPS (Maj+F3)",
+  "显示 FPS（Shift+F3）")
+X(AJ_PANTALLA_COMPLETA, "Pantalla completa (Alt+Enter)", "Full screen (Alt+Enter)", "Tela cheia (Alt+Enter)",
+  "Vollbild (Alt+Enter)", "Plein écran (Alt+Entrée)",
+  "全屏（Alt+Enter）")
+X(AJ_UI_SIMPLE, "Interfaz simple (F2)", "Simple interface (F2)", "Interface simples (F2)",
+  "Einfache Oberfläche (F2)", "Interface simple (F2)",
+  "简洁界面（F2）")
+X(AJ_OPACIDAD, "Opacidad de ventanas (0-255)", "Window opacity (0-255)", "Opacidade das janelas (0-255)",
+  "Fensterdeckkraft (0-255)", "Opacité des fenêtres (0-255)",
+  "窗口不透明度（0-255）")
+X(AJ_LOGO, "Logo PNG (vacío = texto)", "Login PNG logo (empty = text)",
+  "Logo PNG (vazio = texto)", "PNG-Logo (leer = Text)", "Logo PNG (vide = texte)",
+  "登录 PNG 标志（空 = 文字）")
+X(AJ_VENTANA_ANCHO, "Ventana: ancho", "Window: width", "Janela: largura", "Fenster: Breite", "Fenêtre : largeur",
+  "窗口：宽度")
+X(AJ_VENTANA_ALTO, "Ventana: alto", "Window: height", "Janela: altura", "Fenster: Höhe", "Fenêtre : hauteur",
+  "窗口：高度")
+X(AJ_ZOOM, "Zoom (0 = automático)", "Zoom (0 = automatic)", "Zoom (0 = automático)", "Zoom (0 = automatisch)",
+  "Zoom (0 = automatique)",
+  "缩放（0 = 自动）")
+X(AJ_IDIOMA, "Idioma del juego", "Game language", "Idioma do jogo", "Spielsprache", "Langue du jeu",
+  "游戏语言")
+X(AJ_IDIOMA_AUTO, "Automático (sistema)", "Automatic (system)", "Automático (sistema)", "Automatisch (System)",
+  "Automatique (système)",
+  "自动（系统）")
+X(AJ_MUSICA, "Música (0-100)", "Music (0-100)", "Música (0-100)", "Musik (0-100)", "Musique (0-100)",
+  "音乐（0-100）")
+X(AJ_EFECTOS, "Efectos (0-100)", "Effects (0-100)", "Efeitos (0-100)", "Effekte (0-100)", "Effets (0-100)",
+  "音效（0-100）")
+X(AJ_SERVIDOR_EDITAR, "Servidor a editar", "Server to edit", "Servidor a editar", "Zu bearbeitender Server",
+  "Serveur à modifier",
+  "要编辑的服务器")
+X(AJ_AGREGAR, "Agregar", "Add", "Adicionar", "Hinzufügen", "Ajouter",
+  "添加")
+X(AJ_QUITAR, "Quitar", "Remove", "Remover", "Entfernen", "Retirer",
+  "移除")
+X(AJ_NOMBRE, "Nombre", "Name", "Nome", "Name", "Nom",
+  "名称")
+X(AJ_HOST, "Host (IP o nombre)", "Host (IP or name)", "Host (IP ou nome)", "Host (IP oder Name)",
+  "Hôte (IP ou nom)",
+  "主机（IP 或域名）")
+X(AJ_PUERTO, "Puerto", "Port", "Porta", "Port", "Port",
+  "端口")
+X(AJ_PROTOCOLO, "Protocolo", "Protocol", "Protocolo", "Protokoll", "Protocole",
+  "协议")
+X(AJ_CUENTA, "Cuenta (la última usada)", "Account (last used)", "Conta (a última usada)",
+  "Konto (zuletzt verwendet)", "Compte (dernier utilisé)",
+  "账号（上次使用）")
+X(AJ_LANZADOR, "Lanzador (opcional)", "Launcher (optional)", "Lançador (opcional)", "Launcher (optional)",
+  "Lanceur (optionnel)",
+  "启动器（可选）")
+X(AJ_SERVIDOR_ENTRAR, "Servidor al entrar", "Server on login", "Servidor ao entrar", "Server beim Anmelden",
+  "Serveur à la connexion",
+  "登录时使用的服务器")
+X(AJ_SIN_DATOS, "Todavía no hay datos guardados por personaje.", "No character data saved yet.",
+  "Ainda não há dados salvos por personagem.", "Noch keine Charakterdaten gespeichert.",
+  "Aucune donnée de personnage enregistrée pour l'instant.",
+  "还没有按角色保存的数据。")
+X(AJ_SIN_DATOS_2, "Se crean al asignar hechizos a F5-F12 o a la barra Alt+1..0.",
+  "They are created when you assign spells to F5-F12 or the Alt+1..0 bar.",
+  "São criados ao atribuir magias a F5-F12 ou à barra Alt+1..0.",
+  "Sie entstehen, wenn du Zauber auf F5-F12 oder die Leiste Alt+1..0 legst.",
+  "Ils sont créés en assignant des sorts à F5-F12 ou à la barre Alt+1..0.",
+  "在把魔法分配到 F5-F12 或 Alt+1..0 快捷栏时创建。")
+X(AJ_PERSONAJE, "Personaje", "Character", "Personagem", "Charakter", "Personnage",
+  "角色")
+X(AJ_ATAJOS_NO, "Atajos F5-F12: ninguno", "F5-F12 shortcuts: none", "Atalhos F5-F12: nenhum",
+  "Tasten F5-F12: keine", "Raccourcis F5-F12 : aucun",
+  "F5-F12 快捷键：无")
+X(AJ_ATAJOS_SI, "Atajos F5-F12: guardados", "F5-F12 shortcuts: saved", "Atalhos F5-F12: salvos",
+  "Tasten F5-F12: gespeichert", "Raccourcis F5-F12 : enregistrés",
+  "F5-F12 快捷键：已保存")
+X(AJ_BARRA_NO, "Barra Alt+1..0: ninguna", "Alt+1..0 bar: none", "Barra Alt+1..0: nenhuma",
+  "Leiste Alt+1..0: keine", "Barre Alt+1..0 : aucune",
+  "Alt+1..0 快捷栏：无")
+X(AJ_BARRA_SI, "Barra Alt+1..0: guardada", "Alt+1..0 bar: saved", "Barra Alt+1..0: salva",
+  "Leiste Alt+1..0: gespeichert", "Barre Alt+1..0 : enregistrée",
+  "Alt+1..0 快捷栏：已保存")
+X(AJ_QUITAR_ATAJOS, "Quitar atajos F5-F12", "Remove F5-F12 shortcuts", "Remover atalhos F5-F12",
+  "Tasten F5-F12 entfernen", "Retirer les raccourcis F5-F12",
+  "清除 F5-F12 快捷键")
+X(AJ_AUTOBUFFS_NO, "Auto-buffs: ninguno", "Auto-buffs: none", "Auto-buffs: nenhum", "Auto-Buffs: keine", "Auto-buffs : aucun",
+  "自动增益：无")
+X(AJ_AUTOBUFFS_SI, "Auto-buffs: guardados", "Auto-buffs: saved", "Auto-buffs: salvos", "Auto-Buffs: gespeichert",
+  "Auto-buffs : enregistrés",
+  "自动增益：已保存")
+X(AJ_QUITAR_AUTOBUFFS, "Quitar auto-buffs", "Remove auto-buffs", "Remover auto-buffs", "Auto-Buffs entfernen",
+  "Retirer les auto-buffs",
+  "清除自动增益")
+X(AJ_ORDEN_NO, "Orden del inventario: el del servidor", "Inventory order: the server's",
+  "Ordem do inventário: a do servidor", "Inventarreihenfolge: die des Servers", "Ordre de l'inventaire : celui du serveur",
+  "背包排序：服务器顺序")
+X(AJ_ORDEN_SI, "Orden del inventario: guardado", "Inventory order: saved", "Ordem do inventário: salva",
+  "Inventarreihenfolge: gespeichert", "Ordre de l'inventaire : enregistré",
+  "背包排序：已保存")
+X(AJ_QUITAR_ORDEN, "Quitar orden", "Remove order", "Remover ordem", "Reihenfolge entfernen", "Retirer l'ordre",
+  "清除排序")
+X(AJ_ORDEN_QUITADO, "%s: orden del inventario quitado (al pulsar Guardar)", "%s: inventory order removed (press Save)",
+  "%s: ordem do inventário removida (ao pulsar Salvar)", "%s: Inventarreihenfolge entfernt (Speichern drücken)",
+  "%s : ordre de l'inventaire retiré (appuyer sur Enregistrer)",
+  "%s：背包排序已清除（按“保存”时生效）")
+X(AJ_AUTOBUFFS_QUITADOS, "%s: auto-buffs quitados (al pulsar Guardar)", "%s: auto-buffs removed (press Save)",
+  "%s: auto-buffs removidos (ao pulsar Salvar)", "%s: Auto-Buffs entfernt (Speichern drücken)",
+  "%s : auto-buffs retirés (appuyer sur Enregistrer)",
+  "%s：自动增益已清除（按“保存”时生效）")
+X(AJ_USAR_AUTOBUFFS, "Auto-buffs (casilleros junto a la barra)", "Auto-buffs (slots next to the bar)",
+  "Auto-buffs (espaços junto à barra)", "Auto-Buffs (Felder neben der Leiste)", "Auto-buffs (cases près de la barre)",
+  "自动增益（快捷栏旁的格子）")
+X(AJ_USAR_AUTOPOCION, "Auto-poción (botón e indicador)", "Auto potion (button and indicator)",
+  "Auto-poção (botão e indicador)", "Auto-Trank (Knopf und Anzeige)", "Auto-potion (bouton et indicateur)",
+  "自动药水（按钮与指示）")
+X(AJ_AUTOPOCION, "Auto-poción", "Auto potion", "Auto-poção", "Auto-Trank", "Auto-potion",
+  "自动药水")
+X(AJ_UMBRAL_POCION, "Auto-poción con HP bajo", "Auto potion below HP", "Auto-poção com HP abaixo de",
+  "Auto-Trank unter HP", "Auto-potion sous PV",
+  "低于该 HP 自动喝药")
+X(AJ_QUITAR_BARRA, "Quitar barra", "Remove bar", "Remover barra", "Leiste entfernen", "Retirer la barre",
+  "移除快捷栏")
+X(AJ_ATAJOS_QUITADOS, "%s: atajos quitados (al pulsar Guardar)", "%s: shortcuts removed (press Save)",
+  "%s: atalhos removidos (ao pulsar Salvar)", "%s: Tasten entfernt (Speichern drücken)",
+  "%s : raccourcis retirés (appuyez sur Enregistrer)",
+  "%s：快捷键已清除（按“保存”时生效）")
+X(AJ_BARRA_QUITADA, "%s: barra quitada (al pulsar Guardar)", "%s: bar removed (press Save)",
+  "%s: barra removida (ao pulsar Salvar)", "%s: Leiste entfernt (Speichern drücken)",
+  "%s : barre retirée (appuyez sur Enregistrer)",
+  "%s：快捷栏已移除（按“保存”时生效）")
+X(AJ_VENTANAS_DEF, "Posiciones de ventanas: por defecto", "Window positions: default",
+  "Posições das janelas: padrão", "Fensterpositionen: Standard", "Positions des fenêtres : par défaut",
+  "窗口位置：默认")
+X(AJ_VENTANAS_GUARD, "Posiciones de ventanas: guardadas", "Window positions: saved",
+  "Posições das janelas: salvas", "Fensterpositionen: gespeichert", "Positions des fenêtres : enregistrées",
+  "窗口位置：已保存")
+X(AJ_RESTABLECER, "Restablecer posiciones", "Reset positions", "Redefinir posições", "Positionen zurücksetzen",
+  "Réinitialiser les positions",
+  "重置位置")
+X(AJ_VENTANAS_RESET, "Posiciones de ventanas restablecidas (al pulsar Guardar)",
+  "Window positions reset (press Save)", "Posições das janelas redefinidas (ao pulsar Salvar)",
+  "Fensterpositionen zurückgesetzt (Speichern drücken)",
+  "Positions des fenêtres réinitialisées (appuyez sur Enregistrer)",
+  "窗口位置已重置（按“保存”时生效）")
+X(AJ_GUARDAR, "Guardar", "Save", "Salvar", "Speichern", "Enregistrer",
+  "保存")
+X(AJ_GUARDADO, "Guardado y aplicado.", "Saved and applied.", "Salvo e aplicado.", "Gespeichert und übernommen.",
+  "Enregistré et appliqué.",
+  "已保存并应用。")
+X(AJ_GUARDADO_REINICIO, "Guardado. Las carpetas del juego, el pack HD y la tabla de sprites valen al reiniciar.",
+  "Saved. Game folders, the HD pack and the sprite table apply after a restart.",
+  "Salvo. As pastas do jogo, o pacote HD e a tabela de sprites valem ao reiniciar.",
+  "Gespeichert. Spielordner, HD-Paket und Sprite-Tabelle gelten nach dem Neustart.",
+  "Enregistré. Dossiers du jeu, pack HD et table des sprites : au redémarrage.",
+  "已保存。游戏目录、HD 包和精灵表在重启后生效。")
+X(AJ_CARPETAS_EXTRA, "Carpetas extra (con ;)", "Extra folders (with ;)", "Pastas extra (com ;)", "Extra-Ordner (mit ;)",
+  "Dossiers extra (avec ;)",
+  "额外目录（用 ; 分隔）")
+X(AJ_PACK_HD, "Pack HD de la interfaz", "Interface HD pack", "Pacote HD da interface", "HD-Paket der Oberfläche",
+  "Pack HD de l'interface",
+  "界面 HD 包")
+X(AJ_FUENTE_ORIGINAL, "Fuente original (eng.fnt)", "Original font (eng.fnt)", "Fonte original (eng.fnt)",
+  "Originalschrift (eng.fnt)", "Police d'origine (eng.fnt)",
+  "原始字体（eng.fnt）")
+X(AJ_ESCALADO, "Filtro de escalado (Mayús+F5)", "Upscaling filter (Shift+F5)", "Filtro de escala (Shift+F5)",
+  "Skalierungsfilter (Umsch.+F5)", "Filtre d'échelle (Maj+F5)",
+  "缩放滤镜（Shift+F5）")
+X(AJ_VISTA, "Vista (fija o amplia)", "View (fixed or wide)", "Vista (fixa ou ampla)", "Ansicht (fest/weit)",
+  "Vue (fixe ou large)",
+  "视野（固定或宽屏）")
+X(AJ_ALPHA_ORIG, "Transparencia (UI original)", "Transparency (original UI)", "Transparência (UI original)",
+  "Transparenz (Original-UI)", "Transparence (UI d'origine)",
+  "透明度（原始界面）")
+X(AJ_TEXTO_HD, "Texto HD", "HD text", "Texto HD", "HD-Text", "Texte HD",
+  "高清文字")
+X(AJ_GLOBOS, "Globos de diálogo con recuadro", "Framed speech balloons", "Balões de fala com moldura",
+  "Sprechblasen mit Rahmen", "Bulles de dialogue encadrées",
+  "带边框的对话气泡")
+X(AJ_LISTA_SPRITES, "Tabla de sprites (vacío: auto)", "Sprite table (empty: auto)", "Tab. de sprites (vazio: auto)",
+  "Sprite-Tabelle (leer: auto)", "Table sprites (vide : auto)",
+  "精灵表（空 = 自动）")
+X(AJ_NO_ESCRIBE, "No se pudo escribir el archivo de ajustes.", "Could not write the settings file.",
+  "Não foi possível gravar o arquivo de configurações.", "Die Einstellungen konnten nicht geschrieben werden.",
+  "Impossible d'écrire le fichier de paramètres.",
+  "无法写入设置文件。")
+X(AJ_REVERTIR, "Revertir", "Revert", "Reverter", "Zurücksetzen", "Annuler les modifications",
+  "撤销修改")
+X(AJ_RELEIDO, "Se volvieron a leer los ajustes guardados.", "Saved settings were reloaded.",
+  "As configurações salvas foram recarregadas.", "Die gespeicherten Einstellungen wurden neu geladen.",
+  "Les paramètres enregistrés ont été relus.",
+  "已重新读取保存的设置。")
+X(AJ_CERRAR, "Cerrar", "Close", "Fechar", "Schließen", "Fermer",
+  "关闭")

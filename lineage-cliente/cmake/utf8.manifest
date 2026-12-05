@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- Windows: hace que las APIs "ANSI" del sistema y std::filesystem interpreten las rutas
+     estrechas (std::string) como UTF-8, no con la página de códigos local. Necesario porque
+     las carpetas del juego pueden tener caracteres chinos (D:\baidu\天堂(Lineage 8.8C)).
+     Se fusiona en el manifiesto del ejecutable con /MANIFESTINPUT (cmake/windows.manifest). -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings>
+      <activeCodePage xmlns="http://schemas.microsoft.com/SMI/2019/WindowsSettings">UTF-8</activeCodePage>
+    </windowsSettings>
+  </application>
+</assembly>

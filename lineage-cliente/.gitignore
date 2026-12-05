@@ -1,0 +1,54 @@
+# Compilación (usar los presets: build/<preset>)
+build/
+_deps/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+*.a
+/lineage
+/lin_tests
+/explorador
+.cache/
+
+# Capturas sueltas y temporales
+captura.bmp
+*.bmp
+*.swp
+.DS_Store
+
+# Servidor local: se baja y genera con servidor_local/instalar.sh
+servidor_local/l1j-jp/
+servidor_local/datos/
+servidor_local/servidor.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Nunca subir recursos del juego (se leen de la instalación del usuario)
+*.pak
+*.idx
+*.s32
+*.til
+*.spr
+
+# Servidor 3.80C: se baja y genera con servidor_380/instalar.sh
+servidor_380/l1jgo/
+servidor_380/datos/
+servidor_380/servidor.log
+
+# Servidor classic (US 2009 / s3ep1): se baja y genera con servidor_classic/instalar.sh
+servidor_classic/l1jen/
+servidor_classic/datos/
+servidor_classic/server.log
+servidor_classic/servidor.log
+
+# Servidor classic rama 363 (protocolo jp363): se baja y genera con servidor_classic363/instalar.sh
+servidor_classic363/l1jen/
+servidor_classic363/datos/
+servidor_classic363/server.log
+servidor_classic363/servidor.log
+dist/
